@@ -1,4 +1,4 @@
-# 📊 E-Commerce Sales Analytics using SQL & Python
+# E-Commerce Sales Analytics using SQL & Python
 
 ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-blue)
 ![Python](https://img.shields.io/badge/Python-3.12-yellow)
